@@ -33,7 +33,7 @@
 		<thymeleaf-extras-springsecurity.version>3.0.2.RELEASE</thymeleaf-extras-springsecurity.version>
 		
 		<!-- JasperReports -->
-		<jasperreports.version>6.3.0</jasperreports.version>
+		<jasperreports.version>7.0.4</jasperreports.version>
 		
 		<!-- JasperReports Fonts -->
 		<jasperreports-fonts.version>6.0.0</jasperreports-fonts.version>
